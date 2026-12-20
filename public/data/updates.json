@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-19",
-  "last_checked_at": "2026-12-19",
+  "updated_at": "2026-12-20",
+  "last_checked_at": "2026-12-20",
   "source": "EBA DORA official pages",
   "items": [
+    {
+      "title": "Digital Operational Resilience Act | European Banking Authority",
+      "title_zh": "EBA DORA 监管入口",
+      "summary": "The official EBA DORA activity and oversight page changed.",
+      "summary_zh": "EBA DORA 官方活动与监管入口页面有更新。",
+      "summary_en": "The official EBA DORA activity and oversight page changed.",
+      "link": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act",
+      "date": "2026-12-20",
+      "source": "EBA",
+      "source_hash": "7cc6bb13dded2316655b5a8601d2fa28213c331688bc7ec869ffe80e14cc8f40"
+    },
+    {
+      "title": "DORA oversight | European Banking Authority",
+      "title_zh": "EBA DORA 监督入口",
+      "summary": "The official EBA DORA oversight page changed; review whether applicability or action items are affected.",
+      "summary_zh": "EBA DORA 监督页面有更新，需人工核对是否影响适用性或行动项。",
+      "summary_en": "The official EBA DORA oversight page changed; review whether applicability or action items are affected.",
+      "link": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/dora-oversight",
+      "date": "2026-12-20",
+      "source": "EBA",
+      "source_hash": "b630397b1903c63c9bb1ec367a977e2ade14b8cfca72021972550c8e73bd0948"
+    },
     {
       "title": "Digital Operational Resilience Act | European Banking Authority",
       "title_zh": "EBA DORA 监管入口",
@@ -200,28 +222,6 @@
       "date": "2026-12-10",
       "source": "EBA",
       "source_hash": "757268763d77bcef7ba51f22dd9b7da213ae80d8fe6abb44b9b5707edff9ee37"
-    },
-    {
-      "title": "Digital Operational Resilience Act | European Banking Authority",
-      "title_zh": "EBA DORA 监管入口",
-      "summary": "The official EBA DORA activity and oversight page changed.",
-      "summary_zh": "EBA DORA 官方活动与监管入口页面有更新。",
-      "summary_en": "The official EBA DORA activity and oversight page changed.",
-      "link": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act",
-      "date": "2026-12-09",
-      "source": "EBA",
-      "source_hash": "7587106d61bd426b48424aba67f3c6e9adc410ea7020d0cf729ee1bc7ce31042"
-    },
-    {
-      "title": "DORA oversight | European Banking Authority",
-      "title_zh": "EBA DORA 监督入口",
-      "summary": "The official EBA DORA oversight page changed; review whether applicability or action items are affected.",
-      "summary_zh": "EBA DORA 监督页面有更新，需人工核对是否影响适用性或行动项。",
-      "summary_en": "The official EBA DORA oversight page changed; review whether applicability or action items are affected.",
-      "link": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/dora-oversight",
-      "date": "2026-12-09",
-      "source": "EBA",
-      "source_hash": "e349c3f01b7cb0f5937a41b91f68b027bc6d7a3d4c80c325aff3e09bab9829f6"
     }
   ]
 }
